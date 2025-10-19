@@ -1,6 +1,6 @@
 # Amazon Account Creation Test Automation
 
-This project contains automated tests for Amazon account creation flows using Selenium WebDriver and Python with Page Object Model (POM) design pattern and Allure reporting.
+This project contains automated **UI tests** for Amazon account creation flows using **Selenium WebDriver** and **Python** with Page Object Model (POM) design pattern and **Allure** reporting.
 
 ## Project Structure
 
